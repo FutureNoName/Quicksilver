@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 4.4)
-project(Quicksilver)
+project(Quicksilver LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 
